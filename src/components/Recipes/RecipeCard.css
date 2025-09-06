@@ -1,0 +1,71 @@
+/* RecipeCard.css */
+.recipe-card {
+  transition: all 0.3s ease;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.recipe-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.recipe-card:hover .image-container::after {
+  opacity: 1;
+}
+
+.favorite-btn {
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.favorite-btn:hover {
+  transform: scale(1.15);
+}
+
+.loader {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #e53e3e;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Анимация для появления карточек при загрузке */
+@media (prefers-reduced-motion: no-preference) {
+  .recipe-card {
+    view-timeline-name: --recipe-card;
+    view-timeline-axis: block;
+    
+    animation-timeline: --recipe-card;
+    animation-name: fadeIn;
+    
+    animation-range: entry 25% cover 50%;
+    animation-fill-mode: both;
+  }
+}

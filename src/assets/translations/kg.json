@@ -1,0 +1,40 @@
+
+{
+
+  "login_with_google": "Google аркылуу кирүү",
+  "login_with_phone": "Телефон аркылуу кирүү",
+  "email": "Email",
+  "password": "Сырсөз",
+  "no_account": "Аккаунт жокбу?",
+  "have_account": "Аккаунт барбы?",
+  "name": "Аты",
+  "confirm_password": "Сырсөздү ырастаңыз",
+  "passwords_not_match": "Сырсөздөр дал келбейт",
+  "phone_auth": "Телефон аркылуу аутентификация",
+  "phone_number": "Телефон номуру",
+  "send_code": "Кодду жөнөтүү",
+  "verification_code": "Ырастоо коду",
+  "verify_code": "Кодду ырастоо",
+  "back_to_login": "Кирүүгө кайтуу",
+  "welcome": "Кош келиңиз",
+  "recipes": "Рецептер",
+  "healthy": "Ден-соолук",
+  "salads": "Салаттар", 
+  "first_courses": "Биринчи тамактар",
+  "second_courses": "Экинчи тамактар",
+  "drinks": "Ичимдиктер",
+  "cart": "Араба",
+  "favorites": "Тандалмалар",
+  "profile": "Профиль",
+  "login": "Кирүү",
+  "signup": "Катталуу",
+  "logout": "Чыгуу",
+  "search_placeholder": "Рецепт издөө...",
+  "cooking_time": "Даярдоо убактысы",
+  "min": "мүн",
+  "difficulty": {
+    "easy": "Жөнөкөй",
+    "medium": "Орто",
+    "hard": "Кыйын"
+  }
+}
